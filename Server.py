@@ -3,7 +3,7 @@ server_socket=socket.socket(socket.AF_INET, socket.SOCK_STREAM) # sock_stream fo
 server_socket.bind(('10.53.225.136', 12345))
 server_socket.listen(5)
 while True:
-    print("Server waiting for connection")
+    print("Server waiting for connection now")
     client_socket,addr=server_socket.accept()
     print("client connected from", addr,client_socket)
     while True:
