@@ -1,5 +1,7 @@
 import socket
-server_socket=socket.socket(socket.AF_INET, socket.SOCK_STREAM) # sock_stream for tcp and AF_INET for ipv4 protocol
+server_socket=socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+print("hello world")
+# sock_stream for tcp and AF_INET for ipv4 protocol
 server_socket.bind(('10.53.225.136', 12344))
 server_socket.listen(5)
 while True:
