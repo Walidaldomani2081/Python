@@ -1,7 +1,7 @@
 import socket
 client_socket=socket.socket(socket.AF_INET, socket.SOCK_STREAM) 
 client_socket.connect(('10.223.254.136',12345))
-payload='midair in Jerusalem, say subhan alathee asraa be3bdehe men almasjed al7ram ela almasjed alqsa alathee barakna hawlah'
+payload=' in Jerusalem, say subhan alathee asraa be3bdehe men almasjed al7ram ela almasjed alqsa alathee barakna hawlah'
 try:
     while True:
         client_socket.send(payload.encode('utf-8'))
